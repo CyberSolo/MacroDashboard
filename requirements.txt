@@ -1,0 +1,6 @@
+streamlit
+yfinance==0.2.54
+pandas
+ta
+pandas_datareader
+pyinstaller
